@@ -311,8 +311,8 @@ AI_cut/
 
 ### 3. CapCut-Mate 配置组
 - `capcut_mate_enabled` - 是否启用（true/false）
-- `capcut_mate_api_key` - API Key（公钥）
-- `capcut_mate_api_secret` - API Secret（私钥）
+- `capcut_mate_api_key` - API密钥
+- `capcut_mate_api_secret` - API密钥
 - `capcut_mate_api_url` - API地址
 
 ### 4. image2video 图生视频配置组
